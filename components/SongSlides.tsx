@@ -31,7 +31,7 @@ export function SongSlides({ song }: { song: Song }) {
       </nav>
 
       <div key={slide} className="animate-fade-up pb-24">
-        {slide === "Lyrics" && <LyricsPanel sections={song.lyrics} duration={song.duration} />}
+        {slide === "Lyrics" && <LyricsPanel sections={song.lyrics} />}
         {slide === "Photos" && <PhotoStrip photos={song.photos} />}
         {slide === "Letter" && (
           <LetterCard
