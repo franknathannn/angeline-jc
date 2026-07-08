@@ -1,0 +1,147 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+:root {
+  --wine-950: #2a0509;
+  --wine-900: #3f0a10;
+  --wine-800: #5a0f18;
+  --wine-700: #7c1622;
+  --wine-600: #a31f2d;
+  --ember: #c23b3b;
+  --gold: #c9a24b;
+  --gold-soft: #e3cd93;
+  --ivory: #faf3e8;
+  --ivory-dim: #efe2cd;
+  --ink: #241511;
+
+  --font-display: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  background: var(--wine-950);
+  color: var(--ivory);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--wine-950);
+}
+
+/* Velvet carpet texture: layered radial highlights + fine diagonal nap lines */
+.velvet {
+  background-color: var(--wine-900);
+  background-image:
+    radial-gradient(ellipse 120% 80% at 20% -10%, rgba(201, 162, 75, 0.10), transparent 60%),
+    radial-gradient(ellipse 90% 60% at 90% 110%, rgba(0, 0, 0, 0.35), transparent 60%),
+    repeating-linear-gradient(
+      115deg,
+      rgba(0, 0, 0, 0.12) 0px,
+      rgba(0, 0, 0, 0.12) 1px,
+      transparent 1px,
+      transparent 6px
+    ),
+    repeating-linear-gradient(
+      25deg,
+      rgba(255, 255, 255, 0.02) 0px,
+      rgba(255, 255, 255, 0.02) 1px,
+      transparent 1px,
+      transparent 5px
+    );
+}
+
+.grain::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.05;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  z-index: 40;
+}
+
+.hairline-gold {
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  height: 1px;
+}
+
+.text-gold {
+  color: var(--gold-soft);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+.font-serif-alt {
+  font-family: var(--font-serif);
+}
+
+/* Ribbon bookmark, draped from the top of a card */
+.ribbon {
+  position: absolute;
+  top: -6px;
+  left: 28px;
+  width: 34px;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.45));
+}
+
+.ticket-edge {
+  -webkit-mask-image: radial-gradient(circle 7px at 0 50%, transparent 7px, black 7.5px),
+    radial-gradient(circle 7px at 100% 50%, transparent 7px, black 7.5px);
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: left center, right center;
+  mask-image: radial-gradient(circle 7px at 0 50%, transparent 7px, black 7.5px),
+    radial-gradient(circle 7px at 100% 50%, transparent 7px, black 7.5px);
+  mask-repeat: no-repeat;
+  mask-position: left center, right center;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-up {
+  animation: fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes drift {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  50% { transform: translate(6px, -10px) rotate(6deg); }
+}
+.animate-drift {
+  animation: drift 7s ease-in-out infinite;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold-soft);
+  outline-offset: 3px;
+}
