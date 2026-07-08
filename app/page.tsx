@@ -1,10 +1,12 @@
 import Link from "next/link";
 import { songs } from "@/lib/songs";
 import { Ribbon } from "@/components/Ribbon";
+import { IntroLetter } from "@/components/IntroLetter";
 
 export default function Home() {
   return (
     <main className="relative min-h-screen overflow-hidden px-6 py-20 sm:py-28">
+      <IntroLetter />
       <CurtainSwag />
 
       <div className="relative mx-auto max-w-xl text-center">

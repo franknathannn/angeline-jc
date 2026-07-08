@@ -46,7 +46,8 @@ export const songs: Song[] = [
     letter: {
       heading: "Letter for my baby",
       paragraphs: [
-        "Oi asan na letter mo"
+        "\"Because maybe... You're gonna be the one that saves me... And after all... You're my wonderwall\"",
+        "I never realized until we met that I would relate to this song so much, not just me, but also maybe you. I really believe that you were the one who saved me, that you're my Wonderwall"
       ],
       signOff: "— always yours",
     },
@@ -75,8 +76,8 @@ export const songs: Song[] = [
     letter: {
       heading: "Letter for my baby",
       paragraphs: [
-        "Replace this paragraph with your own letter for this song. Say why this one — what night it reminds you of, what it felt like.",
-        "Keep going as long as you want; the page scrolls.",
+        "\"My beatin' heart belongs to you... I walked for miles 'til I found you... I'm here to honour you... If I lose everything in the fire... I'm sendin' all my love to you\"",
+        "No matter what happens, no matter how low we get, as in no matter what situation I'm in, I'd still walk for miles just to find you, and I'll like to dedicate everything just for you"
       ],
       signOff: "— always yours",
     },
@@ -103,8 +104,8 @@ export const songs: Song[] = [
     letter: {
       heading: "Letter for my baby",
       paragraphs: [
-        "Replace this paragraph with your own letter for this song — the story of meeting them, or what this song means now.",
-        "Add more paragraphs as needed.",
+        "\"You gave me a reason for my being... And I love what I'm feelin'... You gave me a meaning to my life... Yes, I've gone beyond existing... And it all began when I met you\"",
+        "I'd like to dedicate this song to you, because before I met you, I was only freestyling life, but then I started to really love my life and take better care of my self, and you were the reason why, because you came into my life."
       ],
       signOff: "— always yours",
     },
